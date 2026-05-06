@@ -1,0 +1,20 @@
+#!/bin/bash
+
+date
+
+echo "Eres mi La Nina. $(whoami), you want me to be your leada"
+echo "Carita de no cento pero la mas atraveda"
+echo " Eres mi La Nina, you want me to be you leada"
+echo "--Carito de no cente per la mas atraveda."
+
+echo "Hey baby you know where i'm from, sit on me with that tequilla and the rum. $(pwd)"
+
+echo "I could see you undress me with your eyes, mami latina I got to know you a ride or die."
+
+ls -la
+
+BASE_DIR=$(pwd)
+BACK_UP_DIR="La_Nina_Backup"
+
+cp -r $BASE_DIR $BACK_UP_DIR #this backs up the base directory to copy all files and subdirectories.
+
